@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Sitio web educativo sobre turismo en Islandia">
+
+<title>Turismo en Islandia</title>
+
+<link rel="stylesheet" href="css/islandia.css">
+
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header>
+
+<h1>Turismo en Islandia</h1>
+
+<p>Descubre cascadas, volcanes, glaciares y auroras boreales</p>
+
+</header>
+
+<!-- MENSAJE DINÁMICO -->
+
+<div id="mensajeBienvenida"></div>
+
+<!-- MENÚ -->
+
+<nav aria-label="Menú principal">
+
+<a href="#inicio">Inicio</a>
+
+<a href="#lugares">Lugares</a>
+
+<a href="#galeria">Galería</a>
+
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+<!-- CONTENIDO -->
+
+<main>
+
+<!-- INICIO -->
+
+<section id="inicio">
+
+<h2>Bienvenidos</h2>
+
+<p>
+Islandia es uno de los destinos naturales más impresionantes del mundo.
+Sus paisajes incluyen cascadas gigantes, volcanes activos, glaciares y
+las famosas auroras boreales.
+</p>
+
+<p>
+En este sitio podrás conocer algunos de los lugares más increíbles para visitar
+y disfrutar de la naturaleza única de este país nórdico.
+</p>
+
+</section>
+
+<!-- LUGARES -->
+
+<section id="lugares">
+
+<h2>Lugares destacados</h2>
+
+<ul>
+
+<li>Cascada Gullfoss</li>
+
+<li>Parque Nacional Thingvellir</li>
+
+<li>Laguna Azul</li>
+
+<li>Glaciar Vatnajökull</li>
+
+</ul>
+
+</section>
+
+<!-- GALERÍA -->
+
+<section id="galeria">
+
+<h2>Galería</h2>
+
+<div class="slider">
+
+<img id="imagenSlider" src="images/cascada.jpg" alt="Imagen de Islandia">
+
+<div class="botonesSlider">
+
+<button onclick="anterior()">Anterior</button>
+
+<button onclick="siguiente()">Siguiente</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p>
+Si deseas recibir más información sobre turismo en Islandia puedes escribirnos.
+</p>
+
+<form>
+
+<label for="nombre">Nombre</label>
+
+<input type="text" id="nombre" name="nombre" required>
+
+<label for="correo">Correo electrónico</label>
+
+<input type="email" id="correo" name="correo" required>
+
+<label for="mensaje">Mensaje</label>
+
+<textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+<button type="submit">Enviar mensaje</button>
+
+</form>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>2026 - Sitio web educativo | Turismo en Islandia</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
