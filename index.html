@@ -3,155 +3,146 @@
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Sitio web educativo sobre turismo en Islandia">
+    <meta name="description" content="Sitio web educativo sobre turismo en Islandia">
 
-<title>Turismo en Islandia</title>
+    <title>Turismo en Islandia</title>
 
-<link rel="stylesheet" href="css/islandia.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="islandia.css">
 
 </head>
 
 <body>
 
-<!-- ENCABEZADO -->
+    <!-- ENCABEZADO -->
+    <header>
 
-<header>
+        <h1>Turismo en Islandia</h1>
 
-<h1>Turismo en Islandia</h1>
+        <p>Descubre cascadas, volcanes, glaciares y auroras boreales</p>
 
-<p>Descubre cascadas, volcanes, glaciares y auroras boreales</p>
+    </header>
 
-</header>
+    <!-- MENSAJE DINÁMICO -->
+    <div id="mensajeBienvenida"></div>
 
-<!-- MENSAJE DINÁMICO -->
+    <!-- MENÚ -->
+    <nav aria-label="Menú principal">
 
-<div id="mensajeBienvenida"></div>
+        <a href="#inicio">Inicio</a>
 
-<!-- MENÚ -->
+        <a href="#lugares">Lugares</a>
 
-<nav aria-label="Menú principal">
+        <a href="#galeria">Galería</a>
 
-<a href="#inicio">Inicio</a>
+        <a href="#contacto">Contacto</a>
 
-<a href="#lugares">Lugares</a>
+    </nav>
 
-<a href="#galeria">Galería</a>
+    <!-- CONTENIDO -->
+    <main>
 
-<a href="#contacto">Contacto</a>
+        <!-- INICIO -->
+        <section id="inicio">
 
-</nav>
+            <h2>Bienvenidos</h2>
 
-<!-- CONTENIDO -->
+            <p>
+                Islandia es uno de los destinos naturales más impresionantes del mundo.
+                Sus paisajes incluyen cascadas gigantes, volcanes activos, glaciares y
+                las famosas auroras boreales.
+            </p>
 
-<main>
+            <p>
+                En este sitio podrás conocer algunos de los lugares más increíbles para visitar
+                y disfrutar de la naturaleza única de este país nórdico.
+            </p>
 
-<!-- INICIO -->
+        </section>
 
-<section id="inicio">
+        <!-- LUGARES -->
+        <section id="lugares">
 
-<h2>Bienvenidos</h2>
+            <h2>Lugares destacados</h2>
 
-<p>
-Islandia es uno de los destinos naturales más impresionantes del mundo.
-Sus paisajes incluyen cascadas gigantes, volcanes activos, glaciares y
-las famosas auroras boreales.
-</p>
+            <ul>
 
-<p>
-En este sitio podrás conocer algunos de los lugares más increíbles para visitar
-y disfrutar de la naturaleza única de este país nórdico.
-</p>
+                <li>Cascada Gullfoss</li>
 
-</section>
+                <li>Parque Nacional Thingvellir</li>
 
-<!-- LUGARES -->
+                <li>Laguna Azul</li>
 
-<section id="lugares">
+                <li>Glaciar Vatnajökull</li>
 
-<h2>Lugares destacados</h2>
+            </ul>
 
-<ul>
+        </section>
 
-<li>Cascada Gullfoss</li>
+        <!-- GALERÍA -->
+        <section id="galeria">
 
-<li>Parque Nacional Thingvellir</li>
+            <h2>Galería</h2>
 
-<li>Laguna Azul</li>
+            <div class="slider">
 
-<li>Glaciar Vatnajökull</li>
+                <img id="imagenSlider" src="cascada.jpg" alt="Imagen de Islandia">
 
-</ul>
+                <div class="botonesSlider">
 
-</section>
+                    <button onclick="anterior()">Anterior</button>
 
-<!-- GALERÍA -->
+                    <button onclick="siguiente()">Siguiente</button>
 
-<section id="galeria">
+                </div>
 
-<h2>Galería</h2>
+            </div>
 
-<div class="slider">
+        </section>
 
-<img id="imagenSlider" src="images/cascada.jpg" alt="Imagen de Islandia">
+        <!-- CONTACTO -->
+        <section id="contacto">
 
-<div class="botonesSlider">
+            <h2>Contacto</h2>
 
-<button onclick="anterior()">Anterior</button>
+            <p>
+                Si deseas recibir más información sobre turismo en Islandia puedes escribirnos.
+            </p>
 
-<button onclick="siguiente()">Siguiente</button>
+            <form>
 
-</div>
+                <label for="nombre">Nombre</label>
 
-</div>
+                <input type="text" id="nombre" name="nombre" required>
 
-</section>
+                <label for="correo">Correo electrónico</label>
 
-<!-- CONTACTO -->
+                <input type="email" id="correo" name="correo" required>
 
-<section id="contacto">
+                <label for="mensaje">Mensaje</label>
 
-<h2>Contacto</h2>
+                <textarea id="mensaje" name="mensaje" rows="4"></textarea>
 
-<p>
-Si deseas recibir más información sobre turismo en Islandia puedes escribirnos.
-</p>
+                <button type="submit">Enviar mensaje</button>
 
-<form>
+            </form>
 
-<label for="nombre">Nombre</label>
+        </section>
 
-<input type="text" id="nombre" name="nombre" required>
+    </main>
 
-<label for="correo">Correo electrónico</label>
+    <!-- FOOTER -->
+    <footer>
 
-<input type="email" id="correo" name="correo" required>
+        <p>2026 - Sitio web educativo | Turismo en Islandia</p>
 
-<label for="mensaje">Mensaje</label>
+    </footer>
 
-<textarea id="mensaje" name="mensaje" rows="4"></textarea>
-
-<button type="submit">Enviar mensaje</button>
-
-</form>
-
-</section>
-
-</main>
-
-<!-- FOOTER -->
-
-<footer>
-
-<p>2026 - Sitio web educativo | Turismo en Islandia</p>
-
-</footer>
-
-<!-- JAVASCRIPT -->
-
-<script src="js/script.js"></script>
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
 
 </body>
 
